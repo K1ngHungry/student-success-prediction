@@ -27,9 +27,10 @@ Predict student outcomes (Dropout / Enrolled / Graduate) using academic and fina
 | SMOTE + Feature Engineering         | 0.77     | 0.72     | 0.85 / 0.72 / 0.78 | 0.52 / 0.57 / 0.54 | 0.83 / 0.88 / 0.85 |
 | Balanced RF + Feature Engineering   | 0.74     | 0.71     | 0.87 / 0.68 / 0.76 | 0.44 / 0.66 / 0.53 | 0.85 / 0.82 / 0.83 |
 | Balanced RF + SMOTE + Feature Eng.  | 0.77     | 0.72     | 0.85 / 0.70 / 0.77 | 0.51 / 0.58 / 0.54 | 0.83 / 0.88 / 0.85 |
+| Balanced RF + SMOTE + Feature Eng. + Hyperparam Tuning | 0.78 | 0.73 | 0.87 / 0.72 / 0.79 | 0.52 / 0.58 / 0.55 | 0.82 / 0.88 / 0.85 |
 
 
-> **Final chosen model:** models_rf_final.ipynb: Balanced Random Forest + SMOTE + Feature Engineering
+> **Final chosen model:** BalancedRandomForestClassifier with 200 trees, no replacement, random_state=1 (see `models_rf_final.ipynb`).
 
 ---
 

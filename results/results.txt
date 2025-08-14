@@ -78,3 +78,14 @@ Balanced RF + SMOTE + Feature Engineering:
     accuracy                           0.77       885
    macro avg       0.73      0.72      0.72       885
 weighted avg       0.78      0.77      0.77       885
+
+Balanced RF + SMOTE + Feature Engineering + HyperParam Tuning:
+              precision    recall  f1-score   support
+
+     Dropout       0.87      0.72      0.79       284
+    Enrolled       0.52      0.58      0.55       159
+    Graduate       0.82      0.88      0.85       442
+
+    accuracy                           0.78       885
+   macro avg       0.74      0.73      0.73       885
+weighted avg       0.78      0.78      0.78       885
