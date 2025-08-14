@@ -29,7 +29,7 @@ Predict student outcomes (Dropout / Enrolled / Graduate) using academic and fina
 | Balanced RF + SMOTE + Feature Eng.  | 0.77     | 0.72     | 0.85 / 0.70 / 0.77 | 0.51 / 0.58 / 0.54 | 0.83 / 0.88 / 0.85 |
 
 
-> **Final chosen model:** Balanced Random Forest + SMOTE + Feature Engineering
+> **Final chosen model:** models_rf_final.ipynb: Balanced Random Forest + SMOTE + Feature Engineering
 
 ---
 
@@ -37,8 +37,8 @@ Predict student outcomes (Dropout / Enrolled / Graduate) using academic and fina
 
 **Normalized Confusion Matrix**
 
-![Confusion Matrix](images/conf_matrix.png)
+![Confusion Matrix](results/conf_matrix.png)
 
 **Top-10 Feature Importances**
 
-![Top Features](images/top_features.png)
+![Top Features](results/top_features.png)
