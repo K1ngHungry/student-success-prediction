@@ -1,0 +1,22 @@
+Base Model:
+              precision    recall  f1-score   support
+
+     Dropout       0.82      0.73      0.77       284
+    Enrolled       0.54      0.35      0.43       159
+    Graduate       0.78      0.93      0.85       442
+
+    accuracy                           0.76       885
+   macro avg       0.71      0.67      0.68       885
+weighted avg       0.75      0.76      0.75       885
+
+
+Applying SMOTE:
+              precision    recall  f1-score   support
+
+     Dropout       0.86      0.72      0.79       284
+    Enrolled       0.52      0.53      0.53       159
+    Graduate       0.82      0.89      0.85       442
+
+    accuracy                           0.77       885
+   macro avg       0.73      0.72      0.72       885
+weighted avg       0.78      0.77      0.77       885
